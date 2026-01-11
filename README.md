@@ -1,0 +1,2 @@
+# generative-ai
+curso ibm
